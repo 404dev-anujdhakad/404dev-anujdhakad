@@ -1,4 +1,4 @@
-#👨‍💻About Me:
+# 🙂‍↔️ About Me:
 👨‍💻 Frontend Developer | Web Developer<br><br>🚀 Building responsive and interactive web experiences.<br><br>💻 Skills: HTML | CSS | JavaScript | React<br><br>🌱 Always learning and exploring new technologies.<br><br>🎯 Passionate about coding, UI design & problem-solving.<br><br>📌 Turning ideas into reality, one line of code at a time.
 
 
